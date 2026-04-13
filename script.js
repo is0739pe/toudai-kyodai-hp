@@ -7,7 +7,7 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.15 });
 
-document.querySelectorAll('.reason-card, .tutor-card').forEach(el => {
+document.querySelectorAll('.reason-card, .tutor-card, .flow-card').forEach(el => {
   observer.observe(el);
 });
 
